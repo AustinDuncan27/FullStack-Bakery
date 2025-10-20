@@ -1,0 +1,85 @@
+body {
+  background-color: blanchedalmond ;
+}
+
+.brand {
+  font-size: 75px;
+  color: firebrick;
+  margin: 1px;
+  font-style: italic;
+}
+
+
+h1 {
+  align-items: center;
+  margin: 20px;
+  padding: 20px;
+  font-size: 75px;
+}
+
+.testimonial {
+  background-color: lightcoral;
+  text-align: center;
+  padding: 10px;
+  font-style: italic;
+}
+
+p {
+  padding: 10px;
+  margin: 10px;
+}
+
+.info {
+  padding: 20px;
+  margin: 40px;
+  background-color: aliceblue;
+}
+
+nav {
+  border: black;
+  display: flex;
+  flex: 0 10 50px;
+  gap: 45px;
+  flex-direction: row-reverse;
+  align-items: end
+  ;
+}
+
+header {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 200px;
+}
+
+main { 
+  display: flex;
+  flex-grow: 1;
+  gap: 50px;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: black;
+  color: antiquewhite;
+  padding: 50px;
+  font-size: 50px;
+  
+}
+
+li {
+  flex: 10px;
+  background-color: firebrick;
+  padding: 30px;
+  border-radius: 25px;
+  margin: 10px;
+}
+
+ul {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 25px;
+}
